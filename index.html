@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cravings | Canteen</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a class="brand" href="#home">
+      <span class="brand-icon">✦</span>
+      <span>
+        campus<span class="brand-accent">cravings</span>
+        <small>FRESH • QUICK • DELICIOUS</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home">Home</a>
+      <a href="#menu">Food Menu</a>
+      <a href="#cart">My Cart <span class="cart-count" id="navCartCount">0</span></a>
+      <a href="#lab">JS Lab</a>
+    </nav>
+
+    <a class="header-order" href="#menu">
+      Order now <span>↗</span>
+    </a>
+
+  </header>
+
+
+  <main>
+
+    <!-- HOME SECTION -->
+    <section class="hero section-wrap" id="home">
+
+      <div class="hero-copy">
+
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          YOUR CAMPUS, YOUR FLAVOUR
+        </span>
+
+        <h1>
+          Good food.<br>
+          <em>Great</em> college days.
+        </h1>
+
+        <p class="hero-text">
+          Your favourite campus bites are just a few clicks away.
+          Freshly prepared, full of flavour, and ready when you are.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">
+            Explore the menu <span>→</span>
+          </a>
+
+          <a class="text-link" href="#about">
+            Discover our story ↗
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-stars">★★★★★</span>
+
+          <span>
+            <strong>Made for hungry minds</strong>
+            <small>A little happiness between classes.</small>
+          </span>
+        </div>
+
+      </div>
+
+
+      <div class="hero-art">
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85"
+            alt="Fresh colourful food bowl">
+        </div>
+
+        <div class="floating-card">
+          <span class="floating-icon">🥗</span>
+
+          <span>
+            <strong>Fresh every day</strong>
+            <small>Goodness in every bite</small>
+          </span>
+        </div>
+
+        <div class="hero-stamp">
+          GOOD<br>MOOD<br>FOOD
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- BENEFITS SECTION -->
+    <section class="quick-strip">
+
+      <div>
+        <span>01</span>
+        <strong>Freshly prepared</strong>
+        <small>Made with care</small>
+      </div>
+
+      <div>
+        <span>02</span>
+        <strong>Student friendly</strong>
+        <small>Prices you'll love</small>
+      </div>
+
+      <div>
+        <span>03</span>
+        <strong>Easy ordering</strong>
+        <small>Just a few clicks</small>
+      </div>
+
+    </section>
+
+
+    <!-- FOOD MENU SECTION -->
+    <section class="menu-section section-wrap" id="menu">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
+
+          <h2>
+            Explore the <em>menu.</em>
+          </h2>
+
+          <p>
+            Find your new favourite. Add it to your cart and let the cravings begin.
+          </p>
+        </div>
+
+        <a class="text-link" href="#cart">View my cart ↗</a>
+
+      </div>
+
+
+      <!-- SEARCH AND FILTER -->
+      <div class="menu-tools">
+
+        <label class="search-box">
+          <span>⌕</span>
+
+          <input
+            type="search"
+            id="foodSearch"
+            placeholder="Search your favourite food..."
+            aria-label="Search food">
+        </label>
+
+
+        <div class="category-list" id="categoryList">
+
+          <button class="category-btn active" data-category="All">
+            All items
+          </button>
+
+          <button class="category-btn" data-category="Meals">
+            Meals
+          </button>
+
+          <button class="category-btn" data-category="Snacks">
+            Snacks
+          </button>
+
+          <button class="category-btn" data-category="Drinks">
+            Drinks
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOOD ITEMS ARE DISPLAYED HERE BY JAVASCRIPT -->
+      <div class="food-grid" id="foodGrid"></div>
+
+      <p class="empty-search" id="emptySearch" hidden>
+        No food items found. Try another search.
+      </p>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+    <section class="cart-section" id="cart">
+
+      <div class="section-wrap cart-layout">
+
+        <div class="cart-main">
+
+          <span class="eyebrow">YOUR DELICIOUS PICKS</span>
+
+          <h2>Your <em>cart.</em></h2>
+
+          <p class="cart-intro">
+            A good meal is waiting. Review your items below.
+          </p>
+
+          <div id="cartItems" class="cart-items">
+
+            <div class="empty-cart">
+              <span>🛍️</span>
+
+              <h3>Your cart is waiting</h3>
+
+              <p>
+                Add something tasty from the menu to get started.
+              </p>
+
+              <a class="text-link" href="#menu">
+                Browse the menu →
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- BILL DETAILS -->
+        <aside class="bill-card">
+
+          <span class="eyebrow">ORDER SUMMARY</span>
+
+          <h3>Bill details</h3>
+
+          <div class="bill-line">
+            <span>Subtotal</span>
+            <strong id="subtotal">₹0.00</strong>
+          </div>
+
+          <div class="bill-line">
+            <span>GST (5%)</span>
+            <strong id="gst">₹0.00</strong>
+          </div>
+
+          <div class="bill-line discount-line">
+            <span>Student discount (10%)</span>
+            <strong id="discount">− ₹0.00</strong>
+          </div>
+
+          <div class="bill-total">
+            <span>Total to pay</span>
+            <strong id="grandTotal">₹0.00</strong>
+          </div>
+
+          <p class="bill-note">
+            ✨ Your 10% student discount is applied automatically.
+          </p>
+
+          <button class="btn btn-primary checkout-btn" id="placeOrderBtn">
+            Place my order <span>→</span>
+          </button>
+
+          <p class="secure-note">
+            ♡ Made with care for campus life
+          </p>
+
+        </aside>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section section-wrap" id="about">
+
+      <div class="about-mark">
+        CC<span>✦</span>
+      </div>
+
+      <div>
+
+        <span class="eyebrow">MORE THAN JUST A MEAL</span>
+
+        <h2>
+          Good moments<br>
+          start around <em>food.</em>
+        </h2>
+
+      </div>
+
+      <p>
+        Campus Cravings makes your college breaks a little brighter
+        with familiar favourites, student-friendly prices and an
+        easy way to order. Take a pause, enjoy a bite, and get back
+        to being brilliant.
+      </p>
+
+    </section>
+
+
+    <!-- JAVASCRIPT LEARNING SECTION -->
+    <section class="lab-section" id="lab">
+
+      <div class="section-wrap">
+
+        <div class="section-heading lab-heading">
+
+          <div>
+            <span class="eyebrow">LEARN BY DOING</span>
+
+            <h2>
+              Behind the <em>clicks.</em>
+            </h2>
+
+            <p>
+              Explore the JavaScript concepts that bring this canteen website to life.
+            </p>
+          </div>
+
+          <span class="lab-tag">JAVA CONCEPTS</span>
+
+        </div>
+
+
+        <div class="lab-grid">
+
+          <!-- VARIABLES -->
+          <article class="lab-card">
+
+            <span class="lab-number">01</span>
+
+            <h3>Variables & Scope</h3>
+
+            <p>
+              Variables store information. Scope decides where a variable can be used.
+            </p>
+
+            <button class="lab-btn" id="scopeBtn">
+              Explore variable scope ↗
+            </button>
+
+          </article>
+
+
+          <!-- FUNCTIONS -->
+          <article class="lab-card">
+
+            <span class="lab-number">02</span>
+
+            <h3>Functions</h3>
+
+            <p>
+              Functions are reusable blocks of code that perform specific tasks.
+            </p>
+
+            <div class="lab-buttons">
+
+              <button class="lab-btn" id="functionBtn">
+                Function declaration
+              </button>
+
+              <button class="lab-btn" id="expressionBtn">
+                Function expression
+              </button>
+
+              <button class="lab-btn" id="arrowBtn">
+                Arrow function
+              </button>
+
+              <button class="lab-btn" id="iifeBtn">
+                Run IIFE
+              </button>
+
+            </div>
+
+          </article>
+
+
+          <!-- EVENTS -->
+          <article class="lab-card">
+
+            <span class="lab-number">03</span>
+
+            <h3>JavaScript Events</h3>
+
+            <p>
+              Events let the page respond to clicks, typing and other user actions.
+            </p>
+
+            <button class="lab-btn" id="mouseTestBtn">
+              Test mouse event
+            </button>
+
+            <div class="event-demo" id="mouseDemo" tabindex="0">
+              Move your mouse over me
+            </div>
+
+            <input
+              class="lab-input"
+              id="keyDemo"
+              placeholder="Type here to test keyboard events">
+
+            <p class="small-result" id="keyResult">
+              Your keyboard event will appear here.
+            </p>
+
+          </article>
+
+
+          <!-- EVENT TRIGGERS -->
+          <article class="lab-card">
+
+            <span class="lab-number">04</span>
+
+            <h3>Event Triggers</h3>
+
+            <p>
+              JavaScript can attach, remove and trigger events programmatically.
+            </p>
+
+            <button class="lab-btn" id="triggerBtn">
+              Trigger click()
+            </button>
+
+            <button class="lab-btn" id="removeListenerBtn">
+              Remove event listener
+            </button>
+
+            <button class="lab-btn" id="customEventBtn">
+              Generate custom event
+            </button>
+
+            <p class="small-result" id="triggerResult">
+              Try an event trigger.
+            </p>
+
+            <button class="lab-btn" id="hiddenAddBtn">
+              Demo add-to-cart button
+            </button>
+
+          </article>
+
+
+          <!-- POPUP BOXES -->
+          <article class="lab-card">
+
+            <span class="lab-number">05</span>
+
+            <h3>Popup Boxes</h3>
+
+            <p>
+              Browser popups can show messages, ask for confirmation or collect input.
+            </p>
+
+            <div class="lab-buttons">
+
+              <button class="lab-btn" id="alertBtn">
+                Alert box
+              </button>
+
+              <button class="lab-btn" id="confirmBtn">
+                Confirm box
+              </button>
+
+              <button class="lab-btn" id="promptBtn">
+                Prompt box
+              </button>
+
+            </div>
+
+            <p class="small-result" id="popupResult">
+              Your popup result will appear here.
+            </p>
+
+          </article>
+
+
+          <!-- REAL ORDERING -->
+          <article class="lab-card lab-note">
+
+            <span class="lab-number">06</span>
+
+            <h3>Try the real ordering flow</h3>
+
+            <p>
+              Add food, change quantities, search the menu and place an order.
+              The same JavaScript concepts power the complete experience.
+            </p>
+
+            <a class="btn btn-primary" href="#menu">
+              Start ordering <span>→</span>
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a class="brand footer-brand" href="#home">
+
+      <span class="brand-icon">✦</span>
+
+      <span>
+        campus<span class="brand-accent">cravings</span>
+        <small>FRESH • QUICK • DELICIOUS</small>
+      </span>
+
+    </a>
+
+    <p>
+      Made for hungry minds and happy campus days.
+    </p>
+
+    <span>
+      © <span id="year"></span> Campus Cravings
+    </span>
+
+  </footer>
+
+
+  <!-- NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
