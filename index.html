@@ -13,9 +13,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-
 <body>
-
   <!-- HEADER -->
   <header class="site-header">
 
@@ -33,16 +31,11 @@
       <a href="#home">Home</a>
       <a href="#menu">Food Menu</a>
       <a href="#cart">My Cart <span class="cart-count" id="navCartCount">0</span></a>
-      <a href="#lab">JS Lab</a>
     </nav>
-
     <a class="header-order" href="#menu">
       Order now <span>↗</span>
     </a>
-
   </header>
-
-
   <main>
 
     <!-- HOME SECTION -->
@@ -194,8 +187,6 @@
         </div>
 
       </div>
-
-
       <!-- FOOD ITEMS ARE DISPLAYED HERE BY JAVASCRIPT -->
       <div class="food-grid" id="foodGrid"></div>
 
@@ -204,8 +195,6 @@
       </p>
 
     </section>
-
-
     <!-- SHOPPING CART -->
     <section class="cart-section" id="cart">
 
@@ -240,7 +229,6 @@
           </div>
 
         </div>
-
 
         <!-- BILL DETAILS -->
         <aside class="bill-card">
@@ -314,202 +302,6 @@
       </p>
 
     </section>
-
-
-    <!-- JAVASCRIPT LEARNING SECTION -->
-    <section class="lab-section" id="lab">
-
-      <div class="section-wrap">
-
-        <div class="section-heading lab-heading">
-
-          <div>
-            <span class="eyebrow">LEARN BY DOING</span>
-
-            <h2>
-              Behind the <em>clicks.</em>
-            </h2>
-
-            <p>
-              Explore the JavaScript concepts that bring this canteen website to life.
-            </p>
-          </div>
-
-          <span class="lab-tag">JAVA CONCEPTS</span>
-
-        </div>
-
-
-        <div class="lab-grid">
-
-          <!-- VARIABLES -->
-          <article class="lab-card">
-
-            <span class="lab-number">01</span>
-
-            <h3>Variables & Scope</h3>
-
-            <p>
-              Variables store information. Scope decides where a variable can be used.
-            </p>
-
-            <button class="lab-btn" id="scopeBtn">
-              Explore variable scope ↗
-            </button>
-
-          </article>
-
-
-          <!-- FUNCTIONS -->
-          <article class="lab-card">
-
-            <span class="lab-number">02</span>
-
-            <h3>Functions</h3>
-
-            <p>
-              Functions are reusable blocks of code that perform specific tasks.
-            </p>
-
-            <div class="lab-buttons">
-
-              <button class="lab-btn" id="functionBtn">
-                Function declaration
-              </button>
-
-              <button class="lab-btn" id="expressionBtn">
-                Function expression
-              </button>
-
-              <button class="lab-btn" id="arrowBtn">
-                Arrow function
-              </button>
-
-              <button class="lab-btn" id="iifeBtn">
-                Run IIFE
-              </button>
-
-            </div>
-
-          </article>
-
-
-          <!-- EVENTS -->
-          <article class="lab-card">
-
-            <span class="lab-number">03</span>
-
-            <h3>JavaScript Events</h3>
-
-            <p>
-              Events let the page respond to clicks, typing and other user actions.
-            </p>
-
-            <button class="lab-btn" id="mouseTestBtn">
-              Test mouse event
-            </button>
-
-            <div class="event-demo" id="mouseDemo" tabindex="0">
-              Move your mouse over me
-            </div>
-
-            <input
-              class="lab-input"
-              id="keyDemo"
-              placeholder="Type here to test keyboard events">
-
-            <p class="small-result" id="keyResult">
-              Your keyboard event will appear here.
-            </p>
-
-          </article>
-
-
-          <!-- EVENT TRIGGERS -->
-          <article class="lab-card">
-
-            <span class="lab-number">04</span>
-
-            <h3>Event Triggers</h3>
-
-            <p>
-              JavaScript can attach, remove and trigger events programmatically.
-            </p>
-
-            <button class="lab-btn" id="triggerBtn">
-              Trigger click()
-            </button>
-
-            <button class="lab-btn" id="removeListenerBtn">
-              Remove event listener
-            </button>
-
-            <button class="lab-btn" id="customEventBtn">
-              Generate custom event
-            </button>
-
-            <p class="small-result" id="triggerResult">
-              Try an event trigger.
-            </p>
-
-            <button class="lab-btn" id="hiddenAddBtn">
-              Demo add-to-cart button
-            </button>
-
-          </article>
-
-
-          <!-- POPUP BOXES -->
-          <article class="lab-card">
-
-            <span class="lab-number">05</span>
-
-            <h3>Popup Boxes</h3>
-
-            <p>
-              Browser popups can show messages, ask for confirmation or collect input.
-            </p>
-
-            <div class="lab-buttons">
-
-              <button class="lab-btn" id="alertBtn">
-                Alert box
-              </button>
-
-              <button class="lab-btn" id="confirmBtn">
-                Confirm box
-              </button>
-
-              <button class="lab-btn" id="promptBtn">
-                Prompt box
-              </button>
-
-            </div>
-
-            <p class="small-result" id="popupResult">
-              Your popup result will appear here.
-            </p>
-
-          </article>
-
-
-          <!-- REAL ORDERING -->
-          <article class="lab-card lab-note">
-
-            <span class="lab-number">06</span>
-
-            <h3>Try the real ordering flow</h3>
-
-            <p>
-              Add food, change quantities, search the menu and place an order.
-              The same JavaScript concepts power the complete experience.
-            </p>
-
-            <a class="btn btn-primary" href="#menu">
-              Start ordering <span>→</span>
-            </a>
-
-          </article>
 
         </div>
 
